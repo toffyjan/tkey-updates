@@ -10,7 +10,7 @@
   in versions.json — no new QR, no app update.
 -->
 <script>
-  var FALLBACK = "https://youtu.be/wUUwq7mehZM";   // used only if versions.json can't be read
+  var FALLBACK = "https://youtu.be/J7cItvpZDTk";   // used only if versions.json can't be read
   fetch("../versions.json", { cache: "no-store" })
     .then(function (r) { return r.json(); })
     .then(function (j) { location.replace(j.video_tblekey || FALLBACK); })
@@ -23,6 +23,6 @@
 </style>
 </head>
 <body>
-  <p>Opening the pairing video… <a href="https://youtu.be/wUUwq7mehZM">Tap here if nothing happens</a></p>
+  <p>Opening the pairing video… <a href="https://youtu.be/J7cItvpZDTk">Tap here if nothing happens</a></p>
 </body>
 </html>
