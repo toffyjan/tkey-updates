@@ -17,12 +17,21 @@
     .catch(function () { location.replace(FALLBACK); });
 </script>
 <style>
-  body { font-family: system-ui, sans-serif; background: #000; color: #ddd;
-         display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; }
-  a { color: #4dd0e1; }
+  body { font-family: system-ui, sans-serif; background: #111; color: #fff; margin: 0;
+         display: flex; flex-direction: column; min-height: 100vh;
+         align-items: center; justify-content: center; text-align: center; padding: 24px; }
+  h1 { font-size: 22px; margin: 18px 0 6px; }
+  p  { font-size: 16px; color: #bbb; margin: 0; }
+  a  { color: #ff5a5f; font-weight: 600; }
+  .spin { width: 44px; height: 44px; border: 4px solid #333; border-top-color: #e82127;
+          border-radius: 50%; animation: s 0.8s linear infinite; }
+  @keyframes s { to { transform: rotate(360deg); } }
 </style>
 </head>
 <body>
-  <p>Opening the pairing video… <a href="https://youtu.be/dsQu_iay-vA">Tap here if nothing happens</a></p>
+  <div class="spin"></div>
+  <h1>T NFC KEY</h1>
+  <p>Opening the pairing video…</p>
+  <p style="margin-top:18px"><a href="https://youtu.be/dsQu_iay-vA">Tap here if nothing happens</a></p>
 </body>
 </html>
